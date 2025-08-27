@@ -1,0 +1,35 @@
+[tool.poetry]
+name = "prisoner-nn-sim"
+version = "0.1.0"
+description = "Bee society neural network simulation with iterated Prisoner's Dilemma mechanics"
+authors = ["Mark London <marklondon75@gmail.com>"]
+readme = "README.md"
+packages = [{ include = "prisoner_nn_sim", from = "src" }]
+
+
+[tool.poetry.dependencies]
+python = "^3.10"
+numpy = "^1.26"
+matplotlib = "^3.9"
+pandas = "^2.2"
+seaborn = "^0.13.2"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0"
+black = "^24.3"
+flake8 = "^7.1"
+ruff = "^0.12.10"
+mypy = "^1.17.1"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.black]
+line-length = 88
+target-version = ["py310"]
+
+[tool.flake8]
+max-line-length = 88
+extend-ignore = ["E203", "W503"]
+
